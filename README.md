@@ -6,4 +6,4 @@
 - عربي RTL ومتجاوب مع الجوال.
 - بيانات التواصل في كائن `CONFIG` أسفل الملف.
 
-الموقع المباشر: https://kamalmusa222-dotcom.github.io/lamar-website/
+الموقع المباشر: https://lamar-alanazi.github.io/
